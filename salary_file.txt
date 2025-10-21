@@ -1,0 +1,5 @@
+Alex Korp,3000
+Nikita Borisenko,2000
+Sirama Rju,1000
+Sitama Rau,4000
+Srama Raju,7000
